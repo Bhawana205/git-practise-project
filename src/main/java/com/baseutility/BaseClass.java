@@ -9,7 +9,7 @@ public class BaseClass {
 	
 	public void launchBrowser() {
 		
-		driver = new ChromeDriver();
+		driver = new FirefoxDriver();
 	}
 	
 	
