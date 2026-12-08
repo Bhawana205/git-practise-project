@@ -10,9 +10,10 @@ public class BaseClass {
 	
 	public void launchBrowser() {
 		
-		driver = new EdgeDriver();
+
+		driver = new ChromeDriver();
+
 	}
-	
 	
 	
 }
